@@ -135,7 +135,9 @@ Adds a CodeDiff "directory compare" workflow driven from the tree:
 
 ### Navigation & search (`telescope.lua`, `mappings.lua`)
 
-- **telescope-zoxide**: `<Leader>z` jumps to a zoxide directory and opens Neo-Tree there.
+- **telescope-zoxide**: `<Leader>z` (also `<Leader>fz`) jumps to a zoxide directory and opens Neo-Tree there.
+  Long paths are shortened powerlevel10k-style to fit, keeping the target directory visible
+  (`lua/zoxide_display.lua`).
 - TMUX navigation with `Alt + Arrow` keys (`vim-tmux-navigator`).
 - `H` / `L` cycle buffers; `<Leader>bD` picks a buffer to close.
 - Visual-mode `p` pastes without overwriting the yank register.

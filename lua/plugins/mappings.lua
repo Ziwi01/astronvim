@@ -85,7 +85,8 @@ return {
         -- treesj: astrocommunity's <Leader>m shadows the multiple-cursors group
         -- (its command is stripped in user.lua)
         ["<Leader>J"] = { "<Cmd>TSJToggle<CR>", desc = "Toggle Treesitter Join" },
-        ["<Leader>z"] = { "<cmd>Telescope zoxide list<cr>", desc = "Zoxide" },
+        ["<Leader>z"] = { function() require("zoxide_display").open() end, desc = "Zoxide" },
+        ["<Leader>fz"] = { function() require("zoxide_display").open() end, desc = "Find directories" },
         -- OpenCode (astrocommunity's opencode-nvim mappings target an older API).
         -- opencode.nvim `main` sends a prompt straight to the session, so
         -- "add to prompt" opens Ask pre-filled with the context instead.
